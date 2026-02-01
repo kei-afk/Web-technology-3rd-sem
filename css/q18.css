@@ -1,0 +1,12 @@
+body { font-family: Arial, sans-serif; background-color: #f0f0f0; display: flex; justify-content: center; padding: 20px; }
+.form-card { background: white; padding: 20px; border-radius: 8px; width: 400px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+h2 { text-align: center; color: #333; margin-bottom: 10px; }
+fieldset { border: 1px solid #ccc; padding: 15px; }
+legend { font-weight: bold; padding: 0 5px; }
+label { display: block; margin-top: 10px; font-weight: bold; font-size: 14px; }
+input[type="text"], select, textarea { width: 100%; padding: 8px; margin-top: 5px; border: 1px solid #ccc; border-radius: 4px; }
+.radio-group { margin-top: 5px; }
+.terms { margin-top: 15px; font-size: 13px; }
+.buttons { margin-top: 20px; display: flex; gap: 10px; }
+.reg-btn { background-color: #28a745; color: white; border: none; padding: 10px 20px; cursor: pointer; border-radius: 4px; }
+.clear-btn { background-color: #dc3545; color: white; border: none; padding: 10px 20px; cursor: pointer; border-radius: 4px; }

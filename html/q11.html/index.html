@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        /* This is the "freaking box" that contains both layouts */
+        .master-container {
+            border: 1px double #333; /* Thick decorative border */
+            padding: 20px;
+            display: flex;
+            background-color: #f9f9f9;
+        }
+     .layout-box {
+            width: 75%;
+            height: 500px;
+            border: 1px solid #000;
+            background: white;
+     }
+        h2 { text-align: center; font-family: sans-serif; }
+    </style>
+</head>
+<body>
+
+    <h2>Question No. 11: Frame Layouts</h2>
+
+    <div class="master-container">
+        
+        <div class="layout-box">
+            <p align="center"></p>
+            <iframe src="layout1.html" width="100%" height="90%" frameborder="0"></iframe>
+        </div>
+
+        <div class="layout-box">
+            <p align="center"><b></b></p>
+            <iframe src="layout2.html" width="100%" height="90%" frameborder="0"></iframe>
+        </div>
+
+    </div>
+
+</body>
+</html>

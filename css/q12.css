@@ -1,0 +1,11 @@
+
+h2 {
+    color: coral;
+    font-family: 'Arial';
+    text-transform: uppercase;
+    text-decoration: underline;
+}
+
+body {
+    background-color: #ef4c4c;
+}

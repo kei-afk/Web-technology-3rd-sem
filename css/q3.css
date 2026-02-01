@@ -1,0 +1,154 @@
+/* Google Font - High-quality typography is key to elegance */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap');
+
+* { 
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
+}
+
+body { 
+    font-family: 'Inter', sans-serif; 
+    line-height: 1.6; 
+    color: #444; 
+    background-color: #fcfcfc; /* Very light soft gray */
+    scroll-behavior: smooth;
+}
+
+/* Navigation - Modern & Sticky */
+header {
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(10px); /* Frosted glass effect */
+    padding: 1.2rem 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid rgba(0,0,0,0.05);
+}
+
+.logo { 
+    font-weight: 600; 
+    font-size: 1.5rem; 
+    color: #2d3436; 
+}
+
+nav ul { display: flex; list-style: none; }
+nav ul li { margin-left: 30px; }
+nav ul li a { 
+    color: #636e72; 
+    text-decoration: none; 
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover { color: #0984e3; } /* Elegant blue accent */
+
+/* Hero Section - The "Cutesy" Welcome */
+.hero { 
+    background: linear-gradient(120deg, #fdfbfb 0%, #ebedee 100%);
+    padding: 120px 20px; 
+    text-align: center;
+}
+
+.hero h1 { font-size: 3rem; margin-bottom: 15px; color: #2d3436; }
+.hero p { font-size: 1.1rem; color: #636e72; }
+
+/* General Section Styling */
+section { padding: 100px 10%; text-align: center; }
+
+h2 { 
+    font-size: 2rem; 
+    margin-bottom: 40px; 
+    position: relative; 
+    display: inline-block;
+}
+
+/* Subtle underline for titles */
+h2::after {
+    content: '';
+    width: 50%;
+    height: 3px;
+    background: #0984e3;
+    position: absolute;
+    bottom: -10px;
+    left: 25%;
+    border-radius: 10px;
+}
+
+/* Service & Gallery Cards */
+.service-list, .gallery-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.service-item, .photo {
+    background: #fff;
+    padding: 40px 25px;
+    border-radius: 15px; /* Rounded and soft */
+    box-shadow: 0 10px 20px rgba(0,0,0,0.02);
+    border: 1px solid #f0f0f0;
+    transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.service-item:hover, .photo:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.08);
+}
+
+/* Elegant Form */
+form {
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+input, textarea { 
+    width: 100%; 
+    padding: 15px; 
+    margin: 10px 0; 
+    border: 1px solid #dfe6e9; 
+    border-radius: 10px; 
+    background: #fff;
+    font-family: inherit;
+}
+
+input:focus, textarea:focus {
+    outline: none;
+    border-color: #0984e3;
+}
+
+button { 
+    background: #2d3436; 
+    color: #fff; 
+    padding: 14px 35px; 
+    border: none; 
+    border-radius: 30px; 
+    font-weight: 600;
+    cursor: pointer; 
+    transition: 0.3s ease;
+}
+
+button:hover { 
+    background: #0984e3; 
+    transform: scale(1.05);
+}
+
+/* Footer */
+footer {
+    background: #f1f2f6;
+    padding: 30px;
+    color: #7f8c8d;
+    font-size: 0.85rem;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+    header { flex-direction: column; padding: 20px; }
+    nav ul { margin-top: 20px; }
+    nav ul li { margin: 0 10px; }
+}

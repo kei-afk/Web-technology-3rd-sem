@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>List Styling</title>
+    <style>
+        /* Container for the grid layout */
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .list-box {
+        border: 1px solid #ddd;
+        padding: 20px;
+        width: 200px;
+        text-align: center;
+        background-color: #fff;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); 
+        border-radius: 4px; 
+        margin-bottom: 10px;
+    }
+
+    body {
+        background-color: #f9f9f9; /* Light grey background to make shadows visible */
+        font-family: Arial, sans-serif;
+    }
+        ul.disc {
+            list-style-type: disc;
+        }
+        ul.square {
+            list-style-type: square;
+        }
+        ul.circle {
+            list-style-type: circle;
+        }
+        ol.decimal {
+            list-style-type: decimal;
+        }
+        ol.decimal-leading-zero {
+            list-style-type: decimal-leading-zero;
+        }
+        ol.lower-alpha {
+            list-style-type: lower-alpha;
+        }   
+        h2 {
+                text-align: center;
+            }
+        decimal-leading-zero {
+            list-style-type: decimal-leading-zero;
+        }
+        lower alpha {
+            list-style-type: lower-alpha;
+        }
+</style>
+    </style>
+</head>
+<body>
+
+    <h2>Style Lists</h2>
+    
+    <div class="container">
+        <div class="list-box">
+            <h3>Style disc</h3>
+            <ul class="disc">
+                <li>Friday</li>
+                <li>Monday</li>
+                <li>Saturday</li>
+                <li>Wednesday</li>
+            </ul>
+        </div>
+
+        <div class="list-box">
+            <h3>Style square</h3>
+            <ul class="square">
+                <li>Friday</li>
+                <li>Monday</li>
+                <li>Saturday</li>
+                <li>Wednesday</li>
+            </ul>
+        </div>
+
+        <div class="list-box">
+            <h3>Style circle</h3>
+            <ul class="circle">
+                <li>Friday</li>
+                <li>Monday</li>
+                <li>Saturday</li>
+                <li>Wednesday</li>
+            </ul>
+        </div>
+
+        <div class="list-box">
+            <h3>Style decimal</h3>
+            <ol class="decimal">
+                <li>Friday</li>
+                <li>Monday</li>
+                <li>Saturday</li>
+                <li>Wednesday</li>
+            </ol>
+        </div>
+
+        <div class="list-box" >
+            <h3>Style decimal zero</h3>
+            <ol class="decimal-leading-zero">
+                <li>Friday</li>
+                <li>Monday</li>
+                <li>Saturday</li>
+                <li>Wednesday</li>
+            </ol>
+        </div>
+
+        <div class="list-box">
+            <h3>Style lower-alpha</h3>
+            <ol class="lower-alpha">
+                <li>Friday</li>
+                <li>Monday</li>
+                <li>Saturday</li>
+                <li>Wednesday</li>
+            </ol>
+        </div>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>time table</title>
+    <style>
+        body { 
+            display: flex;
+            font-family: Arial, sans-serif;
+            padding-top: 20%; 
+            padding-left: 20%;
+            font-size: 12px; }
+        table {
+            border-collapse: collapse;
+            background-color: white;
+            color: rgb(25, 25, 25);
+        }
+        td { 
+            border: 3px solid rgb(87, 86, 86);
+            padding: 2px; 
+            height: 20px;
+            text-align: center; }
+        .header-section { 
+            font-weight: bold; 
+        }
+        
+        /* Styling the BREAK column */
+        .break-col { 
+            writing-mode: horizontal-tb; 
+           padding: 2px;
+            font-size: 11px;
+            font-weight: bold;
+            background-color: #ffffff;
+        }
+
+        
+    </style>
+</head>
+<body>
+    <table>
+        <tr class="header-section">
+            <td colspan="6">Time Table</td>
+        </tr>   
+        <tr class="header-section">
+            <td rowspan="6" class="break-col">Hours</td>
+            <td>Mon</td>
+            <td>Tue</td>
+            <td>Wed</td>
+            <td>Thu</td>
+            <td>Fri</td>
+        </tr>
+        <tr>
+            <td>Math</td>
+            <td>Science</td>
+            <td>Math</td>
+            <td>Science</td>
+            <td>Arts</td>
+        </tr>
+         <tr>
+            <td>Math</td>
+            <td>Science</td>
+            <td>Math</td>
+            <td>Science</td>
+            <td>Arts</td>
+        </tr>
+        <tr>
+            <td colspan="5" class="break-col">Lunch</td>
+        </tr>
+         <tr>
+            <td>Math</td>
+            <td>Science</td>
+            <td>Math</td>
+            <td rowspan= "2" colspan="2" class="break-col">Project</td>
+        </tr>
+         <tr>
+            <td>Math</td>
+            <td>Science</td>
+            <td>Math</td>
+        </tr>
+    </table>
+
+
+    
+</body>
+</html>

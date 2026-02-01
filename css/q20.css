@@ -1,0 +1,57 @@
+/* General Resets */
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: sans-serif; }
+body { padding: 40px; }
+
+/* LAYOUT 1 STYLES */
+.layout-one { display: flex; 
+    flex-direction: column; 
+    width: 100%; border: 1px solid #000; }
+.layout-one > * { display: flex; align-items: center; 
+    justify-content: center; height: 40px; }
+
+.l1-header { 
+    background-color: #5b5b8c; 
+    text-align: center;
+    height: 80px;}
+.l1-menu { background-color: #a3b18a; height: 30px; }
+.l1-footer { background-color: #7a7a7a; }
+
+
+
+.l1-main { 
+    display: flex; 
+    height: 300px; /* This sets the overall height of the middle section */
+    width: 100%;
+}
+
+/* Add this rule to make the columns fill that 300px height */
+.l1-main > * {
+    height: 100%; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.l1-left { background-color: #b35a5a; flex: 1.5; }
+.l1-content { background-color: #2ea3f2; flex: 4; }
+.l1-right { background-color: #8e7df0; flex: 1.5; }
+
+/* LAYOUT 2 STYLES */
+.layout-two { display: flex; flex-direction: column; gap: 10px; width: 100%; }
+.l2-box { 
+    background-color: #3f3; 
+    border: 2px solid #000; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    font-weight: bold; 
+}
+
+.l2-header, .l2-footer { height: 60px; }
+
+.l2-middle { display: flex; gap: 10px; height: 350px; }
+.l2-sidebar { width: 15%; }
+.l2-content-area { flex: 1; display: flex; flex-direction: column; gap: 10px; }
+.l2-c1 { flex: 1.5; }
+.l2-row { flex: 1; display: flex; gap: 10px; }
+.l2-c2, .l2-c3 { flex: 1; }

@@ -1,0 +1,36 @@
+/* Basic Reset & Navbar Styles */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: Arial, sans-serif; background-color: #f4f4f4; }
+
+.navbar { background-color: #2c3e50; padding: 15px 0; }
+.nav-links { list-style: none; display: flex; justify-content: center; }
+.nav-links > li { margin: 0 20px; position: relative; } /* Relative is key */
+.nav-links a { text-decoration: none; color: white; font-weight: bold; }
+
+/* Dropdown Menu - Hidden by default */
+.dropdown-content {
+    display: none; /* Hides the menu */
+    position: absolute;
+    background-color: white;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+    top: 100%; /* Positions it directly below parent */
+    left: 0;
+    list-style: none;
+    z-index: 1;
+}
+
+/* Dropdown Links */
+.dropdown-content li a {
+    color: #333;
+    padding: 12px 16px;
+    display: block;
+    border-bottom: 1px solid #ddd;
+}
+
+.dropdown-content li a:hover { background-color: #f1f1f1; }
+
+/* Show the dropdown menu on hover */
+.dropdown:hover .dropdown-content {
+    display: block;
+}

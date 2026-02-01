@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Lab Report 1 - Question 5 (Nested Lists)</title>
+    <style>
+        /* General styling */
+        body {
+            margin: 20px;
+            background-color: #f0f0f0;
+        }
+        .main-container {
+            display: flex;
+            background-color: white;
+            border: 2px solid #000000;
+            max-width: 3000px;
+            margin: 20px auto;
+        }
+
+        .column {
+            flex: 1;
+            padding: 0 40px;
+        }
+        
+        .first-col {
+            padding: 20px;
+            border-right: 1px solid black;
+            font-size: 19px;
+        }
+        .second-col {
+            padding: 20px;
+            border-left: 1px solid black;
+            font-size: 10px;
+        }
+
+        .upper-roman {
+            list-style-type: upper-roman; }
+        .upper-alpha { 
+            list-style-type: upper-alpha; }
+        .disc-list { 
+            list-style-type: disc; }
+        .lower-roman { 
+            list-style-type: lower-roman;}
+        
+        
+        h2 {
+             font-size: 26px;
+            text-align: left;
+            margin-bottom: 15px;    
+            
+        }
+
+        .section-title {
+            font-size: 19px;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="main-container">
+        
+        <div class="column first-col">
+            <h2>Nested Unordered List</h2>
+            <div class="section-title">GeeksforGeeks courses list:</div>
+            <ul>
+                <li>DSA
+                    <ul>
+                        <li>Array</li>
+                        <li>Linked List</li>
+                        <li>Stack</li>
+                        <li>Queue</li>
+                    </ul>
+                </li>
+                <li>Web Technologies
+                    <ul >
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>JavaScript</li>
+                    </ul>
+                </li>
+                <li>Aptitude</li>
+                <li>Gate</li>
+                <li>Placement</li>
+            </ul>
+        </div>
+
+        <div class="column second-col">
+            <h2>Learning Web Development</h2>
+            <ol class="upper-roman">
+                <li>Background Skills
+                    <ol class="upper-alpha">
+                        <li>Unix Commands</li>
+                        <li>Vim Text Editor</li>
+                    </ol>
+                </li>
+                <li>HTML
+                    <ol class="upper-alpha">
+                        <li>Minimal Page</li>
+                        <li>Headings</li>
+                        <li>Tags</li>
+                        <li>Lists
+                            <ul class="lower-roman">
+                                <li>Unordered</li>
+                                <li>Ordered</li>
+                                <li>Definition</li>
+                                <li>Nested</li>
+                            </ul>
+                        </li>
+                        <li>Links
+                            <ol class="lower-roman">
+                                <li>Absolute</li>
+                                <li>Relative</li>
+                            </ol>
+                        </li>
+                        <li>Images</li>
+                    </ol>
+                </li>
+                <li>CSS
+                    <ol class="upper-alpha">
+                        <li>Anatomy</li>
+                        <li>Basic Selectors
+                            <ol class="lower-roman">
+                                <li>Element</li>
+                                <li>Class</li>
+                                <li>ID</li>
+                                <li>Group</li>
+                            </ol>
+                        </li>
+                        <li>The DOM</li>
+                        <li>Advanced Selectors</li>
+                        <li>Box Model</li>
+                    </ol>
+                </li>
+                <li>Programming
+                    <ol class="upper-alpha">
+                        <li>Python</li>
+                        <li>JavaScript</li>
+                    </ol>
+                </li>
+                <li>Database
+                    <ol class="upper-alpha">
+                        <li>The File</li>
+                        <li>Relational</li>
+                    </ol>
+                </li>
+
+                
+                
+            </ol>
+        </div>
+
+    </div>
+
+</body>
+</html>
